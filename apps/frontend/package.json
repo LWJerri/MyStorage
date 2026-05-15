@@ -24,7 +24,7 @@
     "vite": "8.0.8"
   },
   "dependencies": {
-    "@nanostores/persistent": "1.3.3",
+    "@nanostores/persistent": "1.3.4",
     "axios": "1.15.2",
     "bytes-formatter": "21.6.15",
     "nanostores": "1.2.0",
