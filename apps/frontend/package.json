@@ -11,7 +11,7 @@
   "license": "MIT",
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "7.3.3",
-    "@tailwindcss/vite": "4.2.2",
+    "@tailwindcss/vite": "4.3.5",
     "@tsconfig/svelte": "5.0.8",
     "@zerodevx/svelte-toast": "0.9.6",
     "daisyui": "5.5.19",
