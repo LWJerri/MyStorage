@@ -16,7 +16,7 @@
     "@fastify/cookie": "11.0.2",
     "@fastify/cors": "11.4.3",
     "@fastify/multipart": "10.0.0",
-    "@fastify/static": "10.1.2",
+    "@fastify/static": "11.0.0",
     "@prisma/adapter-pg": "7.10.1",
     "@prisma/client": "7.8.0",
     "aws-sdk": "2.1693.0",
