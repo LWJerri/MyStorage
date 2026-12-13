@@ -13,7 +13,7 @@
   "author": "LWJerri (lwjerri.dev)",
   "license": "MIT",
   "dependencies": {
-    "@fastify/cookie": "11.0.2",
+    "@fastify/cookie": "11.1.5",
     "@fastify/cors": "11.4.3",
     "@fastify/multipart": "10.0.0",
     "@fastify/static": "10.1.2",
