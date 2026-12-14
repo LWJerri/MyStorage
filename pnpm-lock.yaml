@@ -85,8 +85,8 @@ importers:
         specifier: 1.22.0
         version: 1.22.0(debug@4.4.3)
       bytes-formatter:
-        specifier: 21.6.15
-        version: 21.6.15
+        specifier: 21.6.20
+        version: 21.6.20
       nanostores:
         specifier: 1.5.5
         version: 1.5.5
@@ -1023,8 +1023,8 @@ packages:
   buffer@4.9.2:
     resolution: {integrity: sha512-xq+q3SRMOxGivLhBNaUdC64hDTQwejJ+H0T/NB1XMtTVEwNTrfFF3gAxiyW0Bu/xWEGhjVKgUcMhCrUy2+uCWg==}
 
-  bytes-formatter@21.6.15:
-    resolution: {integrity: sha512-LInilx8kwHa9MPKigPXQs2vDsUN0qx3uQNsfmSgAZnO+Jhm3rKvsrLjUdL0xDN4dgb34rJ/rE4BfibJY3Lbd/w==}
+  bytes-formatter@21.6.20:
+    resolution: {integrity: sha512-tCByi2X/+//PdeNtznKcDBmRU8DLOtl1/IDHd+6km/VGBqm3jygv34C/shP+pYgo7PcrvT59M3oT1aIJlN3BBQ==}
 
   c12@3.1.0:
     resolution: {integrity: sha512-uWoS8OU1MEIsOv8p/5a82c3H31LsWVR5qiyXVfBNOzfffjUWtPnhAb4BYI2uG2HfGmZmFjCtui5XNWaps+iFuw==}
@@ -2957,7 +2957,7 @@ snapshots:
       ieee754: 1.1.13
       isarray: 1.0.0
 
-  bytes-formatter@21.6.15: {}
+  bytes-formatter@21.6.20: {}
 
   c12@3.1.0:
     dependencies:
