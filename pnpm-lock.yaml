@@ -131,8 +131,8 @@ importers:
         specifier: 5.60.2
         version: 5.60.2
       svelte-preprocess:
-        specifier: 6.0.3
-        version: 6.0.3(postcss@8.5.34)(svelte@5.60.2)(typescript@6.0.3)
+        specifier: 6.0.6
+        version: 6.0.6(postcss@8.5.34)(svelte@5.60.2)(typescript@6.0.3)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -2055,8 +2055,8 @@ packages:
     peerDependencies:
       svelte: 3.x
 
-  svelte-preprocess@6.0.3:
-    resolution: {integrity: sha512-PLG2k05qHdhmRG7zR/dyo5qKvakhm8IJ+hD2eFRQmMLHp7X3eJnjeupUtvuRpbNiF31RjVw45W+abDwHEmP5OA==}
+  svelte-preprocess@6.0.6:
+    resolution: {integrity: sha512-LPHkzQFTATAgUG954hJmNYrfG1Yt6jV8pR4QAx1fCK2ATZKbedopInM4htHw/Aow+x37spXSAKSKRWubVBGvtQ==}
     engines: {node: '>= 18.0.0'}
     peerDependencies:
       '@babel/core': ^7.10.2
@@ -2067,9 +2067,9 @@ packages:
       pug: ^3.0.0
       sass: ^1.26.8
       stylus: '>=0.55'
-      sugarss: ^2.0.0 || ^3.0.0 || ^4.0.0
+      sugarss: ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0
       svelte: ^4.0.0 || ^5.0.0-next.100 || ^5.0.0
-      typescript: ^5.0.0
+      typescript: ^5.0.0 || ^6.0.0
     peerDependenciesMeta:
       '@babel/core':
         optional: true
@@ -3956,7 +3956,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  svelte-preprocess@6.0.3(postcss@8.5.34)(svelte@5.60.2)(typescript@6.0.3):
+  svelte-preprocess@6.0.6(postcss@8.5.34)(svelte@5.60.2)(typescript@6.0.3):
     dependencies:
       svelte: 5.60.2
     optionalDependencies:
